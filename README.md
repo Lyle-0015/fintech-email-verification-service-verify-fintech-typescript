@@ -77,3 +77,6 @@ The example above is intentionally minimal. A few things to wire up for real use
 
 **Is there an SDK I should install first?**  
 No. `src/infrai_email.ts` reaches `email.send` over plain HTTP, which is why the whole setup is `npx tsx` plus one environment variable. For a fintech email verification example that is the entire dependency story.
+
+**Can I send from my own domain?**  
+That is the recommended setup: verify the domain, publish the returned DNS records, then set the from address to it.
